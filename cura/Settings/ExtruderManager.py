@@ -319,7 +319,7 @@ class ExtruderManager(QObject):
         sorted_extruders = sorted(used_extruders, key=lambda extruder: extruder.getValue("extruder_nr"))
         return sorted_extruders[0]
 
-    @deprecated("This method is deprecated because it does not always return the actual initial extruder, use PrintInformation.initialExtruderNr", since="5.14.0")
+    @deprecated("This method is deprecated because it does not always return the actual initial extruder, use PrintInformation.initialExtruderNr", since="1.0.0")
     def getInitialExtruderNr(self) -> int:
         """Get the extruder that the print will start with.
 

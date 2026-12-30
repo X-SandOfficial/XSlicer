@@ -1,7 +1,7 @@
 {
     "metadata": {
         "name": "Colorblind Assist Dark",
-        "inherits": "cura-dark"
+        "inherits": "x-sand-dark"
     },
 
     "colors": {

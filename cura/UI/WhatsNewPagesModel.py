@@ -22,7 +22,7 @@ class WhatsNewPagesModel(WelcomePagesModel):
     "what's new" page. This is also used in the "Help" menu to show the changes log.
     """
 
-    @deprecated("Argument 'application' is unused and will be removed", since="5.14.0")
+    @deprecated("Argument 'application' is unused and will be removed", since="1.0.0")
     def __init__(self, application: "CuraApplication" = None, parent: Optional["QObject"] = None) -> None:
         super().__init__(application, parent)
         self.initialize()

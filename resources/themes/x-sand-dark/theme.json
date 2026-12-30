@@ -1,7 +1,7 @@
 {
     "metadata": {
-        "name": "UltiMaker Dark",
-        "inherits": "cura-light"
+        "name": "X-Sand Dark",
+        "inherits": "x-sand-light"
     },
 
     "base_colors":

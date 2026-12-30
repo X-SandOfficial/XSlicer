@@ -174,7 +174,7 @@ class CuraApplication(QtApplication):
                          tray_icon_name = "cura-icon-32.png" if not ApplicationMetadata.IsAlternateVersion else "cura-icon-32_wip.png",
                          **kwargs)
 
-        self.default_theme = "cura-light"
+        self.default_theme = "x-sand-dark"
 
         self.change_log_url = "https://ultimaker.com/ultimaker-cura-latest-features"
         self.beta_change_log_url = "https://ultimaker.com/ultimaker-cura-beta-features"
@@ -1069,22 +1069,22 @@ class CuraApplication(QtApplication):
     def getSettingVisibilityPresetsModel(self, *args) -> SettingVisibilityPresetsModel:
         return self._setting_visibility_presets_model
 
-    @deprecated("This shouldn't be called anymore, you should directly create a new model instead", since="5.14.0")
+    @deprecated("This shouldn't be called anymore, you should directly create a new model instead", since="1.0.0")
     @pyqtSlot(result = QObject)
     def getWelcomePagesModel(self, *args) -> "WelcomePagesModel":
         return WelcomePagesModel()
 
-    @deprecated("This shouldn't be called anymore, you should directly create a new model instead", since="5.14.0")
+    @deprecated("This shouldn't be called anymore, you should directly create a new model instead", since="1.0.0")
     @pyqtSlot(result = QObject)
     def getAddPrinterPagesModel(self, *args) -> "AddPrinterPagesModel":
         return AddPrinterPagesModel()
 
-    @deprecated("This shouldn't be called anymore, you should directly create a new model instead", since="5.14.0")
+    @deprecated("This shouldn't be called anymore, you should directly create a new model instead", since="1.0.0")
     @pyqtSlot(result = QObject)
     def getAddPrinterPagesModelWithoutCancel(self, *args) -> "AddPrinterPagesModel":
         return AddPrinterPagesModel()
 
-    @deprecated("This shouldn't be called anymore, you should directly create a new model instead", since="5.14.0")
+    @deprecated("This shouldn't be called anymore, you should directly create a new model instead", since="1.0.0")
     @pyqtSlot(result = QObject)
     def getWhatsNewPagesModel(self, *args) -> "WhatsNewPagesModel":
         return WhatsNewPagesModel()

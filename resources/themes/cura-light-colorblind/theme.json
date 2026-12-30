@@ -1,7 +1,7 @@
 {
     "metadata": {
         "name": "Colorblind Assist Light",
-        "inherits": "cura-light"
+        "inherits": "x-sand-light"
     },
 
     "colors": {

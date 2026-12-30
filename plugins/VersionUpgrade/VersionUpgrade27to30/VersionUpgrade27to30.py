@@ -11,7 +11,7 @@ import re
 from UM.VersionUpgrade import VersionUpgrade #We're inheriting from this.
 
 _renamed_themes = {
-    "cura": "cura-light"
+    "cura": "x-sand-dark"
 } # type: Dict[str, str]
 _renamed_i18n = {
     "7s": "en_7S",

@@ -43,7 +43,7 @@ class WelcomePagesModel(ListModel):
     NextPageButtonTextRole = Qt.ItemDataRole.UserRole + 4  # The text for the next page button
     PreviousPageButtonTextRole = Qt.ItemDataRole.UserRole + 5  # The text for the previous page button
 
-    @deprecated_argument(1, "application", "It is unused and will be removed", since="5.14.0")
+    @deprecated_argument(1, "application", "It is unused and will be removed", since="1.0.0")
     def __init__(self, application: "CuraApplication" = None, parent: Optional["QObject"] = None) -> None:
         super().__init__(parent)
 
@@ -190,7 +190,7 @@ class WelcomePagesModel(ListModel):
         should_show_function = next_page_item.get("should_show_function", lambda: True)
         return should_show_function()
 
-    @deprecated("This shouldn't be called anymore, you should create a new model for each view instead", since = "5.14.0")
+    @deprecated("This shouldn't be called anymore, you should create a new model for each view instead", since = "1.0.0")
     @pyqtSlot()
     def resetState(self) -> None:
         """

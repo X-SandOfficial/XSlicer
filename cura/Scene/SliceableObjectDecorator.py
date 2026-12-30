@@ -60,7 +60,7 @@ class SliceableObjectDecorator(SceneNodeDecorator):
     def getPaintTextureChangedSignal(self) -> Signal:
         return self.paintTextureChanged
 
-    @deprecated("Replaced by 'setPaintedCountsDirty', since that now also counts the painted 'support' texels.", since="5.14.0")
+    @deprecated("Replaced by 'setPaintedCountsDirty', since that now also counts the painted 'support' texels.", since="1.0.0")
     def setPaintedExtrudersCountDirty(self) -> None:
         if "extruder" in self._texture_data_mapping:
             self.setPaintedCountsDirty(self._texture_data_mapping["extruder"])

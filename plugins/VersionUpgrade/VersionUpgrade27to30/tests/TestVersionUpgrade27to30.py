@@ -139,7 +139,7 @@ theme = cura
 [metadata]
 setting_version = 2
 """,
-        "cura-light"
+        "x-sand-dark"
     ),
     (
         "No theme",
