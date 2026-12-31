@@ -1,44 +1,3 @@
-
-> [!IMPORTANT]
-> Due to recent malicious activity on public GitHub repositories, where attackers have posted malware and harmful instructions in issues:
->
-> **Warning:** Do not execute random code snippets provided by unknown parties.
->
-> The posted command uses:
-> - `irm` — an alias for `Invoke-RestMethod`, which downloads content from a URL.
-> - `iex` — an alias for `Invoke-Expression`, which executes the downloaded content as PowerShell code.
->
-> Together, these commands download content from `wininit.sbs` and immediately execute it. **Do not run this command.** This pattern is commonly used to distribute malware.
->
-> If you have already run it, disconnect the device from the network and contact your IT or security team. Do not enter any passwords or credentials until the device has been inspected.
-<br>
-
-> [!IMPORTANT]  
-> We switched to a 🔴NEW🔴, new remote server for our Conan Artifacts (again; **16 December 2026**).
-> 
-> Please update your Conan Configuration:
-> ```
-> conan config install https://github.com/ultimaker/conan-config.git
-> ```
-
-<br>
-
-<div align = center>
-
-[![Badge Issues]][Issues]   
-[![Badge PullRequests]][PullRequests]   
-[![Badge Closed]][Closed]
-
-[![Badge Size]][#]   
-[![Badge License]][License]   
-[![Badge Contributors]][Contributors]
-
-[![Badge Test]][Test]   
-[![Badge Conan]][Conan]   
-[![Badge Downloads]][Downloads]
-<br>
-<br>
-
 ![Logo]
 
 # Ultimaker Cura
@@ -54,16 +13,9 @@
 
 <br>
 
-[![Button Building]][Building]   
-[![Button Plugins]][Plugins]   
-[![Button Machines]][Machines]
+[![OSSF Scorecard supply-chain security](https://github.com/X-SandOfficial/XSlicer/actions/workflows/security_badge.yml/badge.svg?branch=main)](https://github.com/X-SandOfficial/XSlicer/actions/workflows/security_badge.yml)
 
-[![Button Report]][Report]   
-[![Button Settings]][Settings]   
-[![Button Localize]][Localize]
-
-[![Button Libraries]][Libraries]
-
+[![CodeQL Advanced](https://github.com/X-SandOfficial/XSlicer/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/X-SandOfficial/XSlicer/actions/workflows/codeql.yml)
 <br>
 <br>
 
@@ -77,7 +29,6 @@
 
 <br>
 
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Ultimaker/Cura/badge)](https://api.securityscorecards.dev/projects/github.com/Ultimaker/Cura)
 
 <br>
 
@@ -100,20 +51,20 @@
 [Report]: docs/Report.md
 [Logo]: resources/images/cura-icon.png
 [#]: #
-[Libraries]: https://github.com/Ultimaker/Cura/blob/main/licenses_thirdparty
+[Libraries]: https://github.com/X-Sand-Official/X-Slicer/blob/main/licenses_thirdparty
 
 
 <!---------------------------------[ Badges ]---------------------------------->
 
-[Badge Contributors]: https://img.shields.io/github/contributors/ultimaker/cura?style=for-the-badge&logoColor=white&labelColor=db5e8a&color=ab4a6c&logo=GitHub
-[Badge PullRequests]: https://img.shields.io/github/issues-pr/ultimaker/cura?style=for-the-badge&logoColor=white&labelColor=bb9f3e&color=937d31&logo=GitExtensions
+[Badge Contributors]: https://img.shields.io/github/contributors/X-Sand-Official/X-Slicer?style=for-the-badge&logoColor=white&labelColor=db5e8a&color=ab4a6c&logo=GitHub
+[Badge PullRequests]: https://img.shields.io/github/issues-pr/X-Sand-Official/X-Slicer?style=for-the-badge&logoColor=white&labelColor=bb9f3e&color=937d31&logo=GitExtensions
 [Badge License]: https://img.shields.io/badge/License-LGPL3-336887.svg?style=for-the-badge&labelColor=458cb5&logoColor=white&logo=GNU
-[Badge Closed]: https://img.shields.io/github/issues-closed/ultimaker/cura?style=for-the-badge&logoColor=white&labelColor=629944&color=446a30&logo=AddThis
-[Badge Issues]: https://img.shields.io/github/issues/ultimaker/cura?style=for-the-badge&logoColor=white&labelColor=c34360&color=933349&logo=AdBlock
-[Badge Conan]: https://img.shields.io/github/actions/workflow/status/Ultimaker/Cura/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&labelColor=6185aa&color=4c6987&logo=Conan&label=Conan%20Package
-[Badge Test]: https://img.shields.io/github/actions/workflow/status/Ultimaker/Cura/unit-test.yml?branch=main&style=for-the-badge&logoColor=white&labelColor=4a999d&color=346c6e&logo=Codacy&label=Unit%20Test
-[Badge Size]: https://img.shields.io/github/repo-size/ultimaker/cura?style=for-the-badge&logoColor=white&labelColor=715a97&color=584674&logo=GoogleAnalytics
-[Badge Downloads]: https://img.shields.io/github/downloads-pre/Ultimaker/Cura/latest/total?style=for-the-badge
+[Badge Closed]: https://img.shields.io/github/issues-closed/X-Sand-Official/X-Slicer?style=for-the-badge&logoColor=white&labelColor=629944&color=446a30&logo=AddThis
+[Badge Issues]: https://img.shields.io/github/issues/X-Sand-Official/X-Slicer?style=for-the-badge&logoColor=white&labelColor=c34360&color=933349&logo=AdBlock
+[Badge Conan]: https://img.shields.io/github/actions/workflow/status/X-Sand-Official/X-Slicer/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&labelColor=6185aa&color=4c6987&logo=Conan&label=Conan%20Package
+[Badge Test]: https://img.shields.io/github/actions/workflow/status/X-Sand-Official/X-Slicer/unit-test.yml?branch=main&style=for-the-badge&logoColor=white&labelColor=4a999d&color=346c6e&logo=Codacy&label=Unit%20Test
+[Badge Size]: https://img.shields.io/github/repo-size/X-Sand-Official/X-Slicer?style=for-the-badge&logoColor=white&labelColor=715a97&color=584674&logo=GoogleAnalytics
+[Badge Downloads]: https://img.shields.io/github/downloads-pre/X-Sand-Official/X-Slicer/latest/total?style=for-the-badge
 
 
 
