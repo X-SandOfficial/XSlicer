@@ -5,26 +5,28 @@ type: software
 message: >-
   If you use this software, please cite it using the
   metadata from this file.
-title: Ultimaker Cura
+title: XSlicer
 abstract: >-
-  A state-of-the-art slicer application built on top
-  of the Uranium framework.
+  A slicer application from X-Sand for 3D printing.
 authors:
-  - name: Ultimaker B.V.
+  - name: X-Sand
 contact:
-  - email: info@ultimaker.com
-    name: "Ultimaker B.V."
-url: "https://ultimaker.com/software/ultimaker-cura"
-repository-code: "https://github.com/Ultimaker/Cura"
+  - email: x-sand-hi@proton.me
+    name: "X-Sand"
+url: "https://X-SandOfficial.github.io/Software/XSlicer"
+repository-code: "https://github.com/X-Sand/XSlicer"
 license: LGPL-3.0
-license-url: "https://github.com/Ultimaker/Cura/blob/main/LICENSE"
-version: 5.4.0
-date-released: "2023-07-04"
+license-url: "https://github.com/X-Sand/XSlicer/blob/main/LICENSE"
+version: 1.0.0
+date-released: "2026-12-31"
 keywords:
-  - Ultimaker
-  - Cura
+  - X-Sand
+  - XSlicer
   - Slicer
   - Uranium
   - Arachne
   - 3D Printing
   - Additive Manufacturing
+  - 3mf
+  - STL
+  - G-code

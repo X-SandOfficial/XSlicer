@@ -1,0 +1,54 @@
+{
+  "cura": {
+    "Windows": {
+      "major": 1,
+      "minor": 0,
+      "revision": 0,
+      "url": "https://ultimaker.com/software/ultimaker-cura/?utm_source=cura&utm_medium=software&utm_campaign=514popup",
+      "whatsnew_txt": "This release fixes a security vulnerability in how UltiMaker Cura opens maliciously crafted files from untrusted sources (.3mf)."
+    },
+    "Linux": {
+      "major": 1,
+      "minor": 0,
+      "revision": 0,
+      "url": "https://ultimaker.com/software/ultimaker-cura/?utm_source=cura&utm_medium=software&utm_campaign=514popup",
+      "whatsnew_txt": "This release fixes a security vulnerability in how UltiMaker Cura opens maliciously crafted files from untrusted sources (.3mf)."
+    },
+    "Darwin": {
+      "major": 1,
+      "minor": 0,
+      "revision": 0,
+      "url": "https://ultimaker.com/software/ultimaker-cura/?utm_source=cura&utm_medium=software&utm_campaign=514popup",
+      "whatsnew_txt": "This release fixes a security vulnerability in how UltiMaker Cura opens maliciously crafted files from untrusted sources (.3mf)."
+    }
+  },
+  "cura-beta": {
+    "Windows": {
+      "major": 1,
+      "minor": 0,
+      "revision": 0,
+      "postfix_type": "beta",
+      "postfix_version": 1,
+      "url": "https://github.com/Ultimaker/Cura/releases/tag/5.14.0-beta.1",
+      "whatsnew_txt": "\u003Ca href='https://ultimaker.com/learn/ultimaker-cura-5-14-beta/'\u003EClick here\u003C/a\u003E to learn more about this new version"
+    },
+    "Linux": {
+      "major": 1,
+      "minor": 0,
+      "revision": 0,
+      "postfix_type": "beta",
+      "postfix_version": 1,
+      "url": "https://github.com/Ultimaker/Cura/releases/tag/5.14.0-beta.1",
+      "whatsnew_txt": "\u003Ca href='https://ultimaker.com/learn/ultimaker-cura-5-14-beta/'\u003EClick here\u003C/a\u003E to learn more about this new version"
+    },
+    "Darwin": {
+      "major": 1,
+      "minor": 0,
+      "revision": 0,
+      "postfix_type": "beta",
+      "postfix_version": 1,
+      "url": "https://github.com/Ultimaker/Cura/releases/tag/5.14.0-beta.1",
+      "whatsnew_txt": "\u003Ca href='https://ultimaker.com/learn/ultimaker-cura-5-14-beta/'\u003EClick here\u003C/a\u003E to learn more about this new version"
+    }
+  }
+}
